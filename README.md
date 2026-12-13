@@ -5,7 +5,7 @@ Run:
     npm install
     npm start
 
-API: http://localhost:5000    Chat page: open the same address in a browser.
+API: http://localhost:5000    
 
 | Method | Route | Access |
 |---|---|---|
